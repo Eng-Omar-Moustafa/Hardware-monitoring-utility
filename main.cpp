@@ -2,7 +2,7 @@
 #include "overlaywindow.h"
 #include "preferenceswindow.h"
 #include "backendworker.h"
-
+//  main function
 int main(int argc, char *argv[]) {
     QApplication app(argc, argv);
 
