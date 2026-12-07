@@ -3,6 +3,7 @@
 #include "preferenceswindow.h"
 #include "backendworker.h"
 //  main function
+//this is my last war
 int main(int argc, char *argv[]) {
     QApplication app(argc, argv);
 
